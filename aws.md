@@ -1,0 +1,1 @@
+ssh to ec2 instance: https://youtu.be/lZMkgOMYYIg?t=1055
