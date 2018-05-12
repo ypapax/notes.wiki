@@ -1,5 +1,0 @@
-[destructuring](https://youtu.be/PB_d3uBkQPs?list=PL0zVEGEvSaeHJppaRLrqjeTPnCH6vw-sm&t=98)
-
-[run ES6 in node.js with babel](https://youtu.be/PB_d3uBkQPs?list=PL0zVEGEvSaeHJppaRLrqjeTPnCH6vw-sm&t=169)
-
-[destructuring in func args with default value](https://youtu.be/PB_d3uBkQPs?list=PL0zVEGEvSaeHJppaRLrqjeTPnCH6vw-sm&t=567)
