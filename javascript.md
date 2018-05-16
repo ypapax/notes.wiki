@@ -6,4 +6,4 @@
 
 [arrow functions - one line statement without return key workd](https://youtu.be/6sQDTgOqh-I?list=PL0zVEGEvSaeHJppaRLrqjeTPnCH6vw-sm&t=672)
 
-[convert callback function into promise function](https://youtu.be/lAJWHHUz8_8?t=1144)
+[convert callback function into promise function](https://youtu.be/lAJWHHUz8_8?t=1144) and [here](https://youtu.be/2d7s3spWAzo?t=521)
