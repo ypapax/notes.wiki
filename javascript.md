@@ -10,4 +10,4 @@
 
 [Promise.all handling errors in one place](https://youtu.be/2d7s3spWAzo?t=915)
 
-[async await vs promises code](https://youtu.be/568g8hxJJp4?t=956)
+[async await vs promises code](https://youtu.be/568g8hxJJp4?t=956) and [Promise.all to execute in parallel](https://youtu.be/568g8hxJJp4?t=1108)
