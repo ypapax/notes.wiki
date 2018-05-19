@@ -1,0 +1,1 @@
+[All my closed issues across all my public repos](https://github.com/issues?q=is%3Aissue+author%3Aypapax+archived%3Afalse+is%3Apublic+is%3Aclosed+user%3Aypapax)
