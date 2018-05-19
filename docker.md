@@ -1,0 +1,1 @@
+[blocking bash line for container](https://github.com/ypapax/kubernetes/issues/2#issuecomment-383396467)
